@@ -1,0 +1,21 @@
+Employee_ID,Department,Salary,Years_Experience,Evaluation_Score,Bonus,First_Name,Last_Name,Performance_Level,Full_Name
+101,IT,85000.0,5,88,5000.0,John,Doe,high,John Doe
+102,HR,60000.0,3,72,3000.0,Jane,Smith,medium,Jane Smith
+103,Sales,80850.0,12,95,7000.0,Ali,Mansour,high,Ali Mansour
+104,IT,95000.0,1,45,0.0,Sara,Lee,low,Sara Lee
+105,Finance,70000.0,8,60,4000.0,Ben,Clark,medium,Ben Clark
+106,Sales,60500.00000000001,4,82,2000.0,Eva,Green,high,Eva Green
+107,HR,73500.0,2,55,0.0,Mona,Ray,medium,Mona Ray
+108,IT,105000.0,10,91,8000.0,Leo,King,high,Leo King
+109,Finance,72000.0,6,78,4500.0,Tom,Cook,medium,Tom Cook
+110,IT,88000.0,9,40,2500.0,Anna,Bell,low,Anna Bell
+111,Sales,63800.00000000001,2,65,1500.0,Ryan,Gos,medium,Ryan Gos
+112,HR,62000.0,5,89,3500.0,Emma,Stone,high,Emma Stone
+113,IT,92000.0,11,77,6000.0,Will,Smith,medium,Will Smith
+114,Sales,59400.00000000001,1,30,1000.0,Kate,Wins,low,Kate Wins
+115,Finance,75000.0,7,85,5000.0,Jack,Spar,high,Jack Spar
+116,IT,110000.0,15,98,9000.0,Bruce,Wayne,high,Bruce Wayne
+117,HR,63000.0,4,70,3200.0,Clark,Kent,medium,Clark Kent
+118,Sales,64900.00000000001,3,66,2100.0,Diana,Prince,medium,Diana Prince
+119,IT,98000.0,9,81,6500.0,Barry,Allen,high,Barry Allen
+120,Finance,77000.0,6,74,4800.0,Hal,Jordan,medium,Hal Jordan
